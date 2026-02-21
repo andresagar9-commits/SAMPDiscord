@@ -2,7 +2,7 @@ local ffi = require("ffi")
 local encoding = require("encoding")
 encoding.default = "CP1251"
 
-local DISCORD_APP_ID = "1458923064891801805" -- // AQUI PUEDEN PONER EL ID DE SU APP DE DISCORD
+local DISCORD_APP_ID = "1474838729234448487" -- // AQUI PUEDEN PONER EL ID DE SU APP DE DISCORD
 local startTimestamp = os.time()
 local PLAYER_PED = PLAYER_PED 
 
@@ -83,13 +83,13 @@ local function updateDiscord(serverName, largeImg, smallImg)
     presence.details = serverName or "Servidor desconocido"
     presence.startTimestamp = startTimestamp
 
-    presence.largeImageKey = largeImg or "sampking" -- // IMAGEN 1
+    presence.largeImageKey = largeImg or "alphazone" -- // IMAGEN 1
     presence.largeImageText = "Grand Theft Auto: San Andreas" -- // TEXTO 1
-    presence.smallImageKey = smallImg or "sampking" -- // IMAGEN 2
-    presence.smallImageText = "Jugando GTA San Andreas Multiplayers" -- // TEXTO 2
+    presence.smallImageKey = smallImg or "alphazone" -- // IMAGEN 2
+    presence.smallImageText = "Jugando AlphaZone Roleplay" -- // TEXTO 2
 
     presence.button1_label = "Unirse al servidor"
-    presence.button1_url = "https://discord.gg/aportesking-1206772406983721010" -- PONER TU LINK AQUI
+    presence.button1_url = "https://alphazone.es/" -- PONER TU LINK AQUI
 
     presence.button2_label = "Visitar web"
     presence.button2_url = "https://sampking.vercel.app" -- // PONER TU LINK AQUI
@@ -120,4 +120,5 @@ end
 
 function onScriptTerminate(script, quitGame)
     discord.Discord_Shutdown()
+
 end
